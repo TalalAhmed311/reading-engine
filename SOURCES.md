@@ -22,3 +22,16 @@ The interface uses original layouts with public-domain artwork from Standard Ebo
 - 117.jpg — https://github.com/standardebooks/william-james_the-varieties-of-religious-experience/blob/master/images/cover.jpg
 
 Icons from lucide-static 1.94.0, see web/lucide-license.txt. Curriculum supplied by the reader. Catalog leads checked against English public-domain metadata from https://github.com/ropensci/gutenbergr/blob/master/data/gutenberg_metadata.rda. The search covered title matches and selected variants in this catalog plus targeted lookups in GITenberg and Standard Ebooks. Unavailable means no verified copy obtained in this search. It makes no claim about other repositories or lending options.
+
+## PDF editions
+
+See [the download report](library/reports/downloaded.csv) for the pinned source, page count and SHA-256 of each file. The ten PDFs are unchanged downloads. Together they add three catalog titles and five alternate formats. The [unavailable report](library/reports/unavailable.csv) lists works still missing. Searches used GitHub PDF paths and repository trees, with targeted edition checks. This was not an exhaustive web search.
+
+- Euclid, *The Thirteen Books of Euclid’s Elements*. Thomas L. Heath’s 1926 second edition in a Dover reprint, three scans covering Books I–II, III–IX and X–XIII. Checked title pages, contents and final indexes. Images only. Use the PDF viewer for the diagrams.
+- Plato, *The Republic* (Jowett), Kant, *Critique of Pure Reason* (Meiklejohn), and Dostoevsky, *The Brothers Karamazov* (Garnett). Project Gutenberg texts with their license notices. Checked title, translation, text volume and end matter.
+- Laozi, *Tao Te Ching*. James Legge translation, Standard Ebooks text, 81 chapters with translator’s material and endnotes.
+- Darwin, *On the Origin of Species*. The PDF reproduces the 1859 first edition, including the index. The existing reader uses the sixth edition. Typography and reconstruction by Michael Koksharov under [CC0](https://github.com/LuciferaseMaster/Darwin-Origin-1859-Book-and-Font/blob/2d7d85283e20e656364344ed375c69a7a20a06ff/LICENSE.md). See [DejaVu notices](library/books/darwin-DejaVu-license.txt).
+- *The Quran*. M. M. Pickthall’s English translation (1930) with parallel Arabic. The reader text was extracted from the English lines, using all 114 chapter bookmarks and their PDF page numbers.
+- *Dhammapada*. Copyright © Thanissaro Bhikkhu 1998, third edition revised 2003. **For free distribution only.** Page 2 authorizes copying or reprinting for free distribution. The original scan is intact. Reader text in the adjacent JSON was generated with OCRmyPDF and Tesseract. Chapter starts were aligned to all 26 headings and the introductory and reference sections. OCR can misread verse numbers and words.
+
+These are structural and sample checks. They do not certify every page or transcription. The 119-page 1902 Edmunds Dhammapada scan was rejected because pages jump from verse 93 to 100 and from 393 to 406. Other excluded results included short selections, placeholder files, non-English-only PDFs, missing Git LFS objects and copies without clear distribution terms.

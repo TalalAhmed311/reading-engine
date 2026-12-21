@@ -15,6 +15,7 @@ let books,
   query = "",
   timer;
 const book = (i) => books.find((b) => b.id == i),
+  available = (b) => Boolean(b.ready || b.pdfs?.length),
   local = () => books.filter((b) => b.ready),
   topics = () => [...new Set(books.flatMap((b) => b.topics))];
 const art = {
@@ -142,14 +143,14 @@ function tile(b) {
   return `<a class="tile" href="#book/${b.id}">${cover(b)}<div class="info"><strong>${esc(b.title)}</strong><span>${esc(b.author)}</span>${b.progress ? `<progress max="100" value="${b.progress}"></progress><small>${b.progress}%</small>` : ""}</div></a>`;
 }
 function row(b, num = "") {
-  return `<a href="#book/${b.id}" class="row">${num ? `<small>${num}</small>` : ""}${cover(b)}<div class="grow"><strong>${esc(b.title)}</strong><small>${esc(b.author)} · ${esc(b.topics.join(" / "))}</small></div><small>${b.ready ? (b.progress ? b.progress + "%" : "In library") : "Needs file"}</small>${icon("chevron-right")}</a>`;
+  return `<a href="#book/${b.id}" class="row">${num ? `<small>${num}</small>` : ""}${cover(b)}<div class="grow"><strong>${esc(b.title)}</strong><small>${esc(b.author)} · ${esc(b.topics.join(" / "))}</small></div><small>${b.ready ? (b.progress ? b.progress + "%" : "In library") : b.pdfs ? "PDF scans" : "Needs file"}</small>${icon("chevron-right")}</a>`;
 }
 function shelf() {
   let r = route(),
     home = r == "library";
   let set = books.filter((b) =>
     home
-      ? b.ready
+      ? available(b)
       : r == "short"
         ? b.shortlist
         : r == "path"
@@ -170,8 +171,8 @@ function shelf() {
       ({
         Reading: b.progress > 0 && b.progress < 100,
         Finished: b.progress == 100,
-        "In library": b.ready,
-        "Needs file": !b.ready,
+        "In library": available(b),
+        "Needs file": !available(b),
       }[filter] ??
         true),
   );
@@ -191,12 +192,12 @@ function shelf() {
               ? a.shortlist - b.shortlist
               : home
                 ? priority(a) - priority(b)
-                : Number(!!b.ready) - Number(!!a.ready),
+                : Number(available(b)) - Number(available(a)),
   );
   let last = local()
     .sort((a, b) => b.touched - a.touched)
     .find((b) => b.progress && b.progress < 100);
-  main.innerHTML = `<section class="hero"><div><h1>${esc(name)}</h1><p>${set.length} books <s>·</s> ${home ? new Set(set.flatMap((b) => b.topics)).size + " topics" : set.filter((b) => b.ready).length + " in library"}</p></div></section>
+  main.innerHTML = `<section class="hero"><div><h1>${esc(name)}</h1><p>${set.length} books <s>·</s> ${home ? new Set(set.flatMap((b) => b.topics)).size + " topics" : set.filter(available).length + " in library"}</p></div></section>
 ${home && last && !query ? `<a class="resume" href="#read/${last.id}/${last.current}/resume">${icon("book-open")} Continue reading <strong>${esc(last.title)}</strong><small>${last.progress}%</small>${icon("arrow-right")}</a>` : ""}
 <div class="toolbar"><div class="tabs">${(home ? ["All books", "Reading", "Finished"] : ["All books", "In library", "Needs file"]).map((t) => `<button class="${filter == t ? "chosen" : ""}" data-action="filter" data-value="${t}">${t}</button>`).join("")}</div>
 <div class="tools"><label class="sort">${icon("arrow-up-down")}<span>${sort}</span>${icon("chevron-down")}<select aria-label="Sort books">${keys.map((t) => `<option ${t == sort ? "selected" : ""}>${t}</option>`).join("")}</select></label>${home ? `<div class="toggle">${["grid", "list"].map((x, j) => `<button aria-label="${x} view" class="${layout == x ? "on" : ""}" data-action="${x}">${icon(j ? "list" : "layout-grid")}</button>`).join("")}</div>` : ""}</div></div>
@@ -275,7 +276,21 @@ const back = `<a class="back" href="#library">${icon("arrow-left")} Library</a>`
 async function detail(b, n = 0) {
   let sections = b.ready ? await api("book/" + b.id) : [],
     chapter = sections[n - 1];
-  main.innerHTML = `${back}<section class="detail">${cover(b)}<div><h5>${esc(b.topics.join(" · "))}</h5><h2>${esc(b.title)}</h2><p>${esc(b.author)}</p><small>${b.ready ? `${b.words.toLocaleString()} words · ${b.chapters} sections${b.pages ? " · " + b.pages + " pages" : ""}` : "Curriculum entry · File needed"} ${esc(b.edition)}</small><div class="actions">${b.ready ? `<a class="primary" href="#read/${b.id}/${n || b.current}/${n ? "" : "resume"}">${icon("book-open")} ${n ? "Read section" : b.progress ? "Continue reading" : "Read book"}</a><a target="_blank" href="/api/file/${b.id}${chapter?.page ? "#page=" + chapter.page : ""}">Original ${b.file.split(".").pop().toUpperCase()} ${icon("external-link")}</a>` : `<button class="primary" data-action="add" data-value="${b.id}">Add my copy</button>`}</div></div></section>
+  const pdfLinks = (b.pdfs || [])
+    .map(
+      (pdf, k) =>
+        `<a href="/api/pdf/${b.id}/${k + 1}" target="_blank">PDF · ${esc(pdf.edition)} · ${pdf.pages} pages ${icon("external-link")}</a>`,
+    )
+    .join("");
+  if (b.pdfs && !b.ready) {
+    main.innerHTML = `${back}<section class="detail">${cover(b)}<div>
+      <h2>${esc(b.title)}</h2><p>${esc(b.author)}</p>
+      <small>Scanned volumes · Text search and highlights unavailable</small>
+      <div class="actions">${pdfLinks}</div>
+      </div></section><h3>Book summary</h3><article>${esc(b.scanGuide)}</article>`;
+    return;
+  }
+  main.innerHTML = `${back}<section class="detail">${cover(b)}<div><h5>${esc(b.topics.join(" · "))}</h5><h2>${esc(b.title)}</h2><p>${esc(b.author)}</p><small>${b.ready ? `${b.words.toLocaleString()} words · ${b.chapters} sections${b.pages ? " · " + b.pages + " pages" : ""}` : "Curriculum entry · File needed"} ${esc(b.edition)}</small><div class="actions">${b.ready ? `<a class="primary" href="#read/${b.id}/${n || b.current}/${n ? "" : "resume"}">${icon("book-open")} ${n ? "Read section" : b.progress ? "Continue reading" : "Read book"}</a><a target="_blank" href="/api/file/${b.id}${chapter?.page ? "#page=" + chapter.page : ""}">Original ${b.file.split(".").pop().toUpperCase()} ${icon("external-link")}</a>` : `<button class="primary" data-action="add" data-value="${b.id}">Add my copy</button>`}${pdfLinks}</div></div></section>
 ${b.ready ? `<div class="columns"><section><h3>${esc(chapter?.title || "Book summary")}</h3><select aria-label="Summary style" id="style">${styles.map((s) => `<option>${s}</option>`).join("")}</select><div id="summary"></div><div class="tags">${(chapter?.concepts || [...new Set(sections.filter((s) => !/(front matter|preface|endnotes)/i.test(s.title)).flatMap((x) => x.concepts))].slice(0, 6)).map((x) => `<a href="#ask/${x}">${x}</a>`).join("")}</div></section><section><h3>Contents</h3><div class="toc">${[{ n: 0, title: "Book summary" }, ...sections].map((s) => `<a href="#book/${b.id}/${s.n}" class="${n == s.n ? "chosen" : ""}">${esc(s.title)}${icon("chevron-right")}</a>`).join("")}</div></section></div>` : `<h3>Find an edition</h3><p>No verified file is stored for this title. Check the language, translator and completeness before importing.</p>${b.candidates.map((k) => `<a href="https://www.gutenberg.org/ebooks/${k}" target="_blank">Gutenberg candidate #${k} ↗ </a>`).join("")} <a href="https://search.worldcat.org/search?q=${encodeURIComponent(b.title + " " + b.author)}" target="_blank">Search WorldCat ↗</a>`}`;
   if (!b.ready) return;
   let rev = 0;
@@ -330,7 +345,8 @@ async function reader(b, n, target) {
   let el = $("#text");
   $(".readbar select").onchange = (e) => go(`read/${b.id}/${e.target.value}`);
   $("#jump-top").onclick = () => scrollTo(0, 0);
-  $("#jump-bottom").onclick = () => scrollTo(0, document.documentElement.scrollHeight);
+  $("#jump-bottom").onclick = () =>
+    scrollTo(0, document.documentElement.scrollHeight);
   $("#size").onclick = () => el.classList.toggle("big");
   $("#note").onmousedown = (ev) => ev.preventDefault();
   $("#note").onclick = () => {
@@ -478,11 +494,11 @@ async function graph(k = 0) {
     name = all[k],
     items = books
       .filter((b) => b.topics.includes(name))
-      .sort((a, b) => Number(!!b.ready) - Number(!!a.ready));
+      .sort((a, b) => Number(available(b)) - Number(available(a)));
   let related = [...new Set(items.flatMap((b) => b.topics))].filter(
     (t) => t != name,
   );
-  main.innerHTML = `<h1>Knowledge map</h1><p>Follow a topic to a book, or explore the connections below.</p><select aria-label="Topic">${all.map((t, i) => `<option value="${i}" ${k == i ? "selected" : ""}>${esc(t)}</option>`).join("")}</select><div class="map"><svg viewBox="0 0 100 100" preserveAspectRatio="none">${items.map((b, i) => `<line x1="20" y1="50" x2="65" y2="${((i + 0.5) * 100) / items.length}"/>`).join("")}</svg><strong>${esc(name)}</strong><div>${items.map((b) => `<a href="#book/${b.id}">${esc(b.title)} <small>${b.ready ? "Read ↗" : "Needs file"}</small></a>`).join("")}</div></div><h3>${related.length ? "Connected topics" : "Explore another topic"}</h3><div class="tags">${(related.length ? related : all.filter((t) => t != name).slice(0, 6)).map((t) => `<a href="#graph/${all.indexOf(t)}">${esc(t)}</a>`).join("")}</div>`;
+  main.innerHTML = `<h1>Knowledge map</h1><p>Follow a topic to a book, or explore the connections below.</p><select aria-label="Topic">${all.map((t, i) => `<option value="${i}" ${k == i ? "selected" : ""}>${esc(t)}</option>`).join("")}</select><div class="map"><svg viewBox="0 0 100 100" preserveAspectRatio="none">${items.map((b, i) => `<line x1="20" y1="50" x2="65" y2="${((i + 0.5) * 100) / items.length}"/>`).join("")}</svg><strong>${esc(name)}</strong><div>${items.map((b) => `<a href="#book/${b.id}">${esc(b.title)} <small>${available(b) ? "Read ↗" : "Needs file"}</small></a>`).join("")}</div></div><h3>${related.length ? "Connected topics" : "Explore another topic"}</h3><div class="tags">${(related.length ? related : all.filter((t) => t != name).slice(0, 6)).map((t) => `<a href="#graph/${all.indexOf(t)}">${esc(t)}</a>`).join("")}</div>`;
   $("main select").onchange = (e) => go("graph/" + e.target.value);
   let group = document.createElement("section");
   main.append(group);

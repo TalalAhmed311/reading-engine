@@ -52,7 +52,16 @@
     "file": "5.txt",
     "sha256": "961047d3396d2779a0cb1504c59d5039f0877ace9129b2c5baecb95c9b420c80",
     "words": 216247,
-    "sections": 11
+    "sections": 11,
+    "pdfs": [
+      {
+        "file": "republic-jowett.pdf",
+        "source": "https://raw.githubusercontent.com/valleyroad4x/the-republig-RAG/a04a7a5763ce53282e5e645cf33bbf8099d8a4df/data/the_republic_plato.pdf",
+        "pages": 397,
+        "sha256": "2678e3de96642191b6b9aaf18d01461557641c55e1c9689cf8ceb25a978ccfdd",
+        "edition": "Benjamin Jowett · Project Gutenberg"
+      }
+    ]
   },
   {
     "id": 6,
@@ -85,7 +94,30 @@
     ],
     "shortlist": 7,
     "order": 7,
-    "candidates": []
+    "candidates": [],
+    "pdfs": [
+      {
+        "file": "euclid-heath-1.pdf",
+        "source": "https://raw.githubusercontent.com/docrealm/book-euclid-elements/2b0d87c9d7de00da5f268790286f461e404fe265/vol1_euclid_heath_2nd_ed.pdf",
+        "pages": 446,
+        "sha256": "8f9ccfb4ed177031b9d482151a4f15f53337391bbfdc632b9c3420e11602f5ef",
+        "edition": "Thomas Heath · Vol. 1 · Books I–II"
+      },
+      {
+        "file": "euclid-heath-2.pdf",
+        "source": "https://raw.githubusercontent.com/docrealm/book-euclid-elements/2b0d87c9d7de00da5f268790286f461e404fe265/vol2_euclid_heath_2nd_ed.pdf",
+        "pages": 442,
+        "sha256": "2682dcb4af4ff9afa1d7fecf5f1b55802b0ffe33eeb10595d795db852cd28385",
+        "edition": "Thomas Heath · Vol. 2 · Books III–IX"
+      },
+      {
+        "file": "euclid-heath-3.pdf",
+        "source": "https://raw.githubusercontent.com/docrealm/book-euclid-elements/2b0d87c9d7de00da5f268790286f461e404fe265/vol3_euclid_heath_2nd_ed.pdf",
+        "pages": 550,
+        "sha256": "dc32e844ad6dfc40675000afe2c308f4fc5b7ddef63c81e285c564a841aaa16f",
+        "edition": "Thomas Heath · Vol. 3 · Books X–XIII"
+      }
+    ]
   },
   {
     "id": 9,
@@ -165,7 +197,16 @@
     "file": "15.txt",
     "sha256": "31030b27f96fa63570bdaa35abf0db03f99fe2a82f95fbb23b614bab5fb0a79f",
     "words": 208023,
-    "sections": 15
+    "sections": 15,
+    "pdfs": [
+      {
+        "file": "critique-meiklejohn.pdf",
+        "source": "https://raw.githubusercontent.com/cartheur-monographs/Kant-Critique/89ddfc34950ea50681ef1c989c1c078cb0686af0/translations/1-Meiklejohn.pdf",
+        "pages": 357,
+        "sha256": "ebb698dbc4e657147fc05dc2a5a059870087d5e3c5da60ce1b83a2e290773ee9",
+        "edition": "J. M. D. Meiklejohn · Project Gutenberg"
+      }
+    ]
   },
   {
     "id": 16,
@@ -262,7 +303,16 @@
     "file": "22.txt",
     "sha256": "6cf57d26086e479007cb9fb501d8324cbd785538fc267dd23f09f9b436317ca1",
     "words": 350762,
-    "sections": 97
+    "sections": 97,
+    "pdfs": [
+      {
+        "file": "karamazov-garnett.pdf",
+        "source": "https://raw.githubusercontent.com/Foysal-001/Books_Non-Academic/8b5de7f3ddc459a53a245ce7f5a8b2436ecabc8f/The%20Brothers%20Karamazov_Fyodor%20Dostoyevsky.pdf",
+        "pages": 942,
+        "sha256": "a70acdcac23bb9a0cc975f9a87138fafa411d865cabc9e111e9b8386fcd461d0",
+        "edition": "Constance Garnett · Project Gutenberg"
+      }
+    ]
   },
   {
     "id": 23,
@@ -332,7 +382,16 @@
     "sha256": "b46220f673d3d5d7a08a115ba88878a20965b7292b5fd09b50cfb5eb2c08f0a6",
     "edition": "The Origin of Species · sixth edition",
     "words": 200147,
-    "sections": 21
+    "sections": 21,
+    "pdfs": [
+      {
+        "file": "darwin-1859.pdf",
+        "source": "https://raw.githubusercontent.com/LuciferaseMaster/Darwin-Origin-1859-Book-and-Font/2d7d85283e20e656364344ed375c69a7a20a06ff/book/Darwin-Origin-1859-Text.pdf",
+        "pages": 544,
+        "sha256": "3e2fe1e9e909eb0adae67661f7b0a4b12de1363524dcfbcc3ba66f4dfe36ab37",
+        "edition": "1859 first edition · M. Koksharov reconstruction"
+      }
+    ]
   },
   {
     "id": 30,
@@ -778,7 +837,16 @@
     "file": "72.epub",
     "sha256": "9757e38a5cb5592750bf0f06f3025ddb6b99e815f4cd9a02125298e2dd83b0fa",
     "words": 38986,
-    "sections": 87
+    "sections": 87,
+    "pdfs": [
+      {
+        "file": "tao-te-ching-legge.pdf",
+        "source": "https://raw.githubusercontent.com/drsamonline/corpus-extendum-vault-01/c459910d43b2400356eb8774d7e6e4f1c652163a/books/tao-te-ching/tao-te-ching.pdf",
+        "pages": 170,
+        "sha256": "fdb72ff9f35cedee952574ebcf0235ea59510edc4f61807ecbbc9b9de4bcad2c",
+        "edition": "James Legge · Standard Ebooks text"
+      }
+    ]
   },
   {
     "id": 73,
@@ -869,7 +937,15 @@
     ],
     "candidates": [
       2800
-    ]
+    ],
+    "file": "quran-pickthall.pdf",
+    "source": "https://raw.githubusercontent.com/bombaymalayalihalqa/pdf-english-quran-translations-using-xelatex/38f471ba6ae9d3532b87a93e9207d941eb17ccc7/pickthall.pdf",
+    "pages": 611,
+    "words": 155746,
+    "sections": 114,
+    "sha256": "a4f6a3a43d9a92721730e46c97afd24fe9d32be172a821bf68ccf650c05ac47a",
+    "edition": "M. M. Pickthall · English reader, parallel Arabic in PDF",
+    "text_sha256": "3258c04edbc399cc4df930baa26d1836aa4a1630706f0cd85becdfd803607836"
   },
   {
     "id": 82,
@@ -1356,7 +1432,15 @@
     ],
     "candidates": [
       2017
-    ]
+    ],
+    "file": "dhammapada-thanissaro.pdf",
+    "source": "https://github.com/chuckfs/pali.canon/blob/a21f7262908fc0d1b5dae69ec0b8268911492efc/data/pali_canon/sutta_pitaka/khuddaka_nikaya/thanissarodhammapada.pdf",
+    "pages": 189,
+    "words": 25540,
+    "sections": 34,
+    "sha256": "1c324af2155ceea554eda78e150d18b69183b0dc5e434c856d916ab96899508d",
+    "edition": "Thanissaro Bhikkhu · 2003 · OCR may contain errors. Check PDF for quotations. Free distribution only.",
+    "text_sha256": "c8ffe8448b1a8b974d5652e625807a1404e5f8908b507a34e2c7d9fc9ac48d75"
   },
   {
     "id": 133,

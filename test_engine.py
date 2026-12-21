@@ -1,3 +1,4 @@
+import hashlib
 import io
 import os
 import subprocess
@@ -8,7 +9,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from fastapi.testclient import TestClient
-from pypdf import PdfWriter
+from pypdf import PdfReader, PdfWriter
 
 import engine as e
 from acquire import validate
@@ -51,6 +52,29 @@ class ReaderTests(unittest.TestCase):
                 "The Republic", [x["title"] for x in e.search(c, "What is justice?")]
             )
             self.assertEqual(e.search(c, "the"), [])
+
+    def test_pdf_editions(self):
+        for b in e.CAT:
+            urls = [
+                (f"/api/pdf/{b['id']}/{k}", pdf)
+                for k, pdf in enumerate(b.get("pdfs", []), 1)
+            ]
+            if b.get("file", "").endswith(".pdf"):
+                urls.append((f"/api/file/{b['id']}", b))
+            for url, pdf in urls:
+                with self.subTest(url=url):
+                    r = self.client.get(url)
+                    self.assertEqual(r.headers["content-type"], "application/pdf")
+                    self.assertEqual(
+                        hashlib.sha256(r.content).hexdigest(), pdf["sha256"]
+                    )
+                    self.assertEqual(
+                        len(PdfReader(io.BytesIO(r.content)).pages), pdf["pages"]
+                    )
+        self.assertEqual(self.client.get("/api/pdf/8/0").status_code, 404)
+        self.assertEqual(self.client.get("/api/pdf/8/4").status_code, 404)
+        self.assertEqual(self.client.get("/api/read/81/114").json()["page"], 611)
+        self.assertEqual(self.client.get("/api/read/132/4").json()["page"], 21)
 
     def test_import(self):
         pdf = PdfWriter()

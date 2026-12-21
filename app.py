@@ -53,9 +53,16 @@ def library():
         data = {b["id"]: b.copy() for b in e.CAT}
         for r in c.execute("select * from books"):
             i = r["id"]
+            if i in data and data[i].get("file") and data[i]["file"] != r["file"]:
+                # A personal import for this title predates the bundled PDF.
+                data[i]["edition"] = "Personal import"
+                data[i]["pdfs"] = [e.BY[i]]
             data.setdefault(i, {}).update(
                 dict(r), topics=json.loads(r["topics"]), ready=True
             )
+        for b in data.values():
+            if b.get("pdfs") and not b.get("ready"):
+                b["scanGuide"] = e.GUIDES.get(str(b["id"]), "")
         return {
             "books": list(data.values()),
             "styles": list(e.STYLES),
@@ -94,9 +101,20 @@ def source(i: int):
         if not b:
             raise HTTPException(404)
         folder = (
-            e.ROOT / "library/books" if "file" in e.BY.get(i, {}) else e.LIB / "imports"
+            e.ROOT / "library/books"
+            if b[0] == e.BY.get(i, {}).get("file")
+            else e.LIB / "imports"
         )
         return FileResponse(folder / b[0], content_disposition_type="inline")
+
+
+@app.get("/api/pdf/{i}/{volume}")
+def reference_pdf(i: int, volume: int):
+    book = e.BY.get(i, {})
+    editions = [book] if book.get("file", "").endswith(".pdf") else book.get("pdfs", [])
+    if not 1 <= volume <= len(editions):
+        raise HTTPException(404)
+    return FileResponse(e.ROOT / "library/books" / editions[volume - 1]["file"])
 
 
 @app.post("/api/summary")

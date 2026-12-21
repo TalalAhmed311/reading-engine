@@ -17,6 +17,7 @@ ROOT = Path(__file__).resolve().parent
 LIB = Path(os.getenv("FOLIO_HOME", ROOT / "library"))
 CAT = json.loads((ROOT / "catalog.json").read_text())
 BY = {b["id"]: b for b in CAT}
+GUIDES = json.loads((ROOT / "guides.json").read_text())
 MODEL = os.getenv("FOLIO_MODEL", "")
 BASE = os.getenv("FOLIO_BASE", "http://127.0.0.1:11434/v1").rstrip("/")
 STYLES = {
@@ -205,7 +206,7 @@ def init():
                 print("Skipped", b["title"], e, flush=True)
 
     with db() as c:
-        for i, body in json.loads((ROOT / "guides.json").read_text()).items():
+        for i, body in GUIDES.items():
             guide = ROOT / "guides" / f"{i}.txt"
             texts = [body] + (guide.read_text().splitlines() if guide.exists() else [])
             for n, t in enumerate(texts):
@@ -239,7 +240,16 @@ def split(text, size):
 
 def index(c, b, data, suffix):
     i = b["id"]
-    parts, w, p = extract(data, suffix, i if "source" in b else None)
+    if "text_sha256" in b:
+        # English text aligned to the original PDF, including OCR for scans.
+        text = (ROOT / "library/books" / b["file"]).with_suffix(".json").read_bytes()
+        if hashlib.sha256(text).hexdigest() != b["text_sha256"]:
+            raise ValueError("Reader text checksum mismatch")
+        parts = json.loads(text)
+        w = sum(len(body.split()) for _, body, _ in parts)
+        p = b["pages"]
+    else:
+        parts, w, p = extract(data, suffix, i if "source" in b else None)
     if "source" in b and (len(parts) != b["sections"] or w < b["words"] * 0.98):
         raise ValueError("Unexpected section or word count")
     c.execute(
