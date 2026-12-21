@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+library/*.sqlite*
+library/imports/
+library/reports/imports.jsonl
+.env
+.DS_Store
+library/reports/acquisition.jsonl

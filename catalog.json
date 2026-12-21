@@ -1,0 +1,1390 @@
+[
+  {
+    "id": 1,
+    "title": "The Trivium: The Liberal Arts of Logic, Grammar, and Rhetoric",
+    "author": "Sister Miriam Joseph",
+    "topics": [
+      "Trivium"
+    ],
+    "shortlist": 5,
+    "order": 4,
+    "candidates": []
+  },
+  {
+    "id": 2,
+    "title": "Organon",
+    "author": "Aristotle",
+    "topics": [
+      "Trivium"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 3,
+    "title": "The Art of Rhetoric",
+    "author": "Aristotle",
+    "topics": [
+      "Trivium"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 4,
+    "title": "A Rulebook for Arguments",
+    "author": "Anthony Weston",
+    "topics": [
+      "Trivium"
+    ],
+    "order": 5,
+    "candidates": []
+  },
+  {
+    "id": 5,
+    "title": "The Republic",
+    "author": "Plato",
+    "topics": [
+      "Trivium",
+      "Ethics & meaning",
+      "Politics & economics"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Republic_1497/master/1497.txt",
+    "pg": 1497,
+    "file": "5.txt",
+    "sha256": "961047d3396d2779a0cb1504c59d5039f0877ace9129b2c5baecb95c9b420c80",
+    "words": 216247,
+    "sections": 11
+  },
+  {
+    "id": 6,
+    "title": "The New Organon",
+    "author": "Francis Bacon",
+    "topics": [
+      "Trivium"
+    ],
+    "candidates": [
+      45988
+    ]
+  },
+  {
+    "id": 7,
+    "title": "A Brief Quadrivium",
+    "author": "Peter Ulrickson",
+    "topics": [
+      "Quadrivium"
+    ],
+    "shortlist": 6,
+    "order": 6,
+    "candidates": []
+  },
+  {
+    "id": 8,
+    "title": "Elements",
+    "author": "Euclid",
+    "topics": [
+      "Quadrivium"
+    ],
+    "shortlist": 7,
+    "order": 7,
+    "candidates": []
+  },
+  {
+    "id": 9,
+    "title": "Introduction to Arithmetic",
+    "author": "Nicomachus of Gerasa",
+    "topics": [
+      "Quadrivium"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 10,
+    "title": "Fundamentals of Music",
+    "author": "Boethius",
+    "topics": [
+      "Quadrivium"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 11,
+    "title": "Almagest",
+    "author": "Ptolemy",
+    "topics": [
+      "Quadrivium"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 12,
+    "title": "Theaetetus",
+    "author": "Plato",
+    "topics": [
+      "Knowledge & reality"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/Theaetetus_1726/master/1726.txt",
+    "pg": 1726,
+    "file": "12.txt",
+    "sha256": "09774a2f957d658d621e8a0e8960bc6a27ea19023559bd2bf4f034280db99b18",
+    "words": 65750,
+    "sections": 2
+  },
+  {
+    "id": 13,
+    "title": "Metaphysics",
+    "author": "Aristotle",
+    "topics": [
+      "Knowledge & reality"
+    ],
+    "order": 10,
+    "candidates": []
+  },
+  {
+    "id": 14,
+    "title": "An Enquiry Concerning Human Understanding",
+    "author": "David Hume",
+    "topics": [
+      "Knowledge & reality"
+    ],
+    "order": 9,
+    "source": "https://raw.githubusercontent.com/GITenberg/An-Enquiry-Concerning-Human-Understanding_9662/master/9662.txt",
+    "pg": 9662,
+    "file": "14.txt",
+    "sha256": "881cfab7a7800f180f2002948f3911a0969fe36c2f82b7e7ffbe07b0cb9bf37f",
+    "words": 57808,
+    "sections": 13
+  },
+  {
+    "id": 15,
+    "title": "Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "topics": [
+      "Knowledge & reality"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Critique-of-Pure-Reason_4280/master/4280.txt",
+    "pg": 4280,
+    "file": "15.txt",
+    "sha256": "31030b27f96fa63570bdaa35abf0db03f99fe2a82f95fbb23b614bab5fb0a79f",
+    "words": 208023,
+    "sections": 15
+  },
+  {
+    "id": 16,
+    "title": "The Problems of Philosophy",
+    "author": "Bertrand Russell",
+    "topics": [
+      "Knowledge & reality"
+    ],
+    "shortlist": 8,
+    "order": 8,
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Problems-of-Philosophy_5827/master/5827.txt",
+    "pg": 5827,
+    "file": "16.txt",
+    "sha256": "15effca773fd76301f2fd5d90c78c99903036cf2de2227bcdccbf710b4ab295e",
+    "words": 42760,
+    "sections": 16
+  },
+  {
+    "id": 17,
+    "title": "Meditations on First Philosophy",
+    "author": "René Descartes",
+    "topics": [
+      "Knowledge & reality",
+      "Mind & psychology"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 18,
+    "title": "Nicomachean Ethics",
+    "author": "Aristotle",
+    "topics": [
+      "Ethics & meaning"
+    ],
+    "source": "https://github.com/standardebooks/aristotle_nicomachean-ethics_f-h-peters",
+    "file": "18.epub",
+    "sha256": "9a0bb859660ec0d3d7cec3ffcba46c7174b93582bbf702dcb0bc13a9024c4897",
+    "words": 100806,
+    "sections": 119
+  },
+  {
+    "id": 19,
+    "title": "Groundwork of the Metaphysics of Morals",
+    "author": "Immanuel Kant",
+    "topics": [
+      "Ethics & meaning"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/Fundamental-Principles-of-the-Metaphysic-of-Morals_5682/master/5682.txt",
+    "pg": 5682,
+    "file": "19.txt",
+    "sha256": "bcb01322b371b62b628256ffb0e88d0732e7b4e3b4e080634607dcc456854146",
+    "edition": "Fundamental Principles of the Metaphysic of Morals",
+    "words": 30805,
+    "sections": 4
+  },
+  {
+    "id": 20,
+    "title": "Utilitarianism",
+    "author": "John Stuart Mill",
+    "topics": [
+      "Ethics & meaning"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/Utilitarianism_11224/master/11224.txt",
+    "pg": 11224,
+    "file": "20.txt",
+    "sha256": "60cca4238579c449588eeb09ee3b296b7bbc6d41022331fa45ea89bd7c04cc71",
+    "words": 27560,
+    "sections": 5
+  },
+  {
+    "id": 21,
+    "title": "Confessions",
+    "author": "Augustine",
+    "topics": [
+      "Ethics & meaning",
+      "Religion"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Confessions-of-St.-Augustine_3296/master/3296.txt",
+    "pg": 3296,
+    "file": "21.txt",
+    "sha256": "f37221c34040d6f1799f92237f33040a5d7a8f387098e90cb1fb159db0e03391",
+    "words": 111804,
+    "sections": 13
+  },
+  {
+    "id": 22,
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "topics": [
+      "Ethics & meaning"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Brothers-Karamazov_28054/master/28054.txt",
+    "pg": 28054,
+    "file": "22.txt",
+    "sha256": "6cf57d26086e479007cb9fb501d8324cbd785538fc267dd23f09f9b436317ca1",
+    "words": 350762,
+    "sections": 97
+  },
+  {
+    "id": 23,
+    "title": "The Myth of Sisyphus",
+    "author": "Albert Camus",
+    "topics": [
+      "Ethics & meaning"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 24,
+    "title": "Physics",
+    "author": "Aristotle",
+    "topics": [
+      "Physics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 25,
+    "title": "Mathematical Principles of Natural Philosophy (Principia)",
+    "author": "Isaac Newton",
+    "topics": [
+      "Physics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 26,
+    "title": "Six Easy Pieces",
+    "author": "Richard Feynman",
+    "topics": [
+      "Physics"
+    ],
+    "order": 23,
+    "candidates": []
+  },
+  {
+    "id": 27,
+    "title": "The Feynman Lectures on Physics",
+    "author": "Richard Feynman, Robert Leighton, and Matthew Sands",
+    "topics": [
+      "Physics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 28,
+    "title": "The Order of Time",
+    "author": "Carlo Rovelli",
+    "topics": [
+      "Physics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 29,
+    "title": "On the Origin of Species",
+    "author": "Charles Darwin",
+    "topics": [
+      "Biology & evolution"
+    ],
+    "order": 24,
+    "source": "https://github.com/standardebooks/charles-darwin_the-origin-of-species",
+    "file": "29.epub",
+    "sha256": "b46220f673d3d5d7a08a115ba88878a20965b7292b5fd09b50cfb5eb2c08f0a6",
+    "edition": "The Origin of Species · sixth edition",
+    "words": 200147,
+    "sections": 21
+  },
+  {
+    "id": 30,
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "topics": [
+      "Biology & evolution"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 31,
+    "title": "What Is Life?",
+    "author": "Erwin Schrödinger",
+    "topics": [
+      "Biology & evolution"
+    ],
+    "order": 25,
+    "candidates": []
+  },
+  {
+    "id": 32,
+    "title": "The Blind Watchmaker",
+    "author": "Richard Dawkins",
+    "topics": [
+      "Biology & evolution"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 33,
+    "title": "The Vital Question",
+    "author": "Nick Lane",
+    "topics": [
+      "Biology & evolution"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 34,
+    "title": "The Principles of Psychology",
+    "author": "William James",
+    "topics": [
+      "Mind & psychology"
+    ],
+    "order": 26,
+    "candidates": [
+      57628,
+      57634
+    ]
+  },
+  {
+    "id": 35,
+    "title": "The Man Who Mistook His Wife for a Hat",
+    "author": "Oliver Sacks",
+    "topics": [
+      "Mind & psychology"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 36,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "topics": [
+      "Mind & psychology"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 37,
+    "title": "The Embodied Mind",
+    "author": "Francisco Varela, Evan Thompson, and Eleanor Rosch",
+    "topics": [
+      "Mind & psychology"
+    ],
+    "order": 27,
+    "candidates": []
+  },
+  {
+    "id": 38,
+    "title": "The Dawn of Everything",
+    "author": "David Graeber and David Wengrow",
+    "topics": [
+      "Anthropology",
+      "World history"
+    ],
+    "shortlist": 4,
+    "candidates": []
+  },
+  {
+    "id": 39,
+    "title": "Maps of Time: An Introduction to Big History",
+    "author": "David Christian",
+    "topics": [
+      "Anthropology",
+      "World history"
+    ],
+    "shortlist": 1,
+    "order": 1,
+    "candidates": []
+  },
+  {
+    "id": 40,
+    "title": "The Human Web",
+    "author": "William H. McNeill and J. R. McNeill",
+    "topics": [
+      "Anthropology",
+      "World history",
+      "Global exchange"
+    ],
+    "shortlist": 3,
+    "order": 3,
+    "candidates": []
+  },
+  {
+    "id": 41,
+    "title": "The Sociological Imagination",
+    "author": "C. Wright Mills",
+    "topics": [
+      "Anthropology"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 42,
+    "title": "The Origins of Political Order",
+    "author": "Francis Fukuyama",
+    "topics": [
+      "Anthropology",
+      "Politics & economics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 43,
+    "title": "Politics",
+    "author": "Aristotle",
+    "topics": [
+      "Politics & economics"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/Politics--A-Treatise-on-Government_6762/master/6762.txt",
+    "pg": 6762,
+    "file": "43.txt",
+    "sha256": "75ac9521b9ca7227a4f4c5e18078d27abbf171f3e8c7192458b42976cfa61e10",
+    "words": 102339,
+    "sections": 9
+  },
+  {
+    "id": 44,
+    "title": "The Muqaddimah",
+    "author": "Ibn Khaldun",
+    "topics": [
+      "Politics & economics",
+      "Islamic civilization"
+    ],
+    "shortlist": 9,
+    "candidates": []
+  },
+  {
+    "id": 45,
+    "title": "The Great Divergence",
+    "author": "Kenneth Pomeranz",
+    "topics": [
+      "Politics & economics",
+      "Global exchange"
+    ],
+    "shortlist": 19,
+    "order": 20,
+    "candidates": []
+  },
+  {
+    "id": 46,
+    "title": "Empires in World History",
+    "author": "Jane Burbank and Frederick Cooper",
+    "topics": [
+      "Politics & economics",
+      "Global exchange"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 47,
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "topics": [
+      "Politics & economics",
+      "China"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Art-of-War_132/master/132.txt",
+    "pg": 132,
+    "file": "47.txt",
+    "sha256": "7d97b653a5e458d3023c8da65efc0805eeff62c20937a55b92d6dc6bff705b4e",
+    "words": 54045,
+    "sections": 14
+  },
+  {
+    "id": 48,
+    "title": "Arthashastra",
+    "author": "traditionally attributed to Kautilya",
+    "topics": [
+      "Politics & economics",
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 49,
+    "title": "The New Penguin History of the World",
+    "author": "J. M. Roberts and Odd Arne Westad",
+    "topics": [
+      "World history"
+    ],
+    "shortlist": 2,
+    "order": 2,
+    "candidates": []
+  },
+  {
+    "id": 50,
+    "title": "World History: Cultures, States, and Societies to 1500",
+    "author": "University System of Georgia",
+    "topics": [
+      "World history"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 51,
+    "title": "The Ancient Near East: A Very Short Introduction",
+    "author": "Amanda H. Podany",
+    "topics": [
+      "Ancient Near East"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 52,
+    "title": "The Rise and Fall of Ancient Egypt",
+    "author": "Toby Wilkinson",
+    "topics": [
+      "Ancient Near East"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 53,
+    "title": "The Persian Empire",
+    "author": "Lindsay Allen",
+    "topics": [
+      "Ancient Near East"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 54,
+    "title": "1177 B.C.: The Year Civilization Collapsed",
+    "author": "Eric H. Cline",
+    "topics": [
+      "Ancient Near East"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 55,
+    "title": "The Oxford History of Ancient Egypt",
+    "author": "edited by Ian Shaw",
+    "topics": [
+      "Ancient Near East"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 56,
+    "title": "Early India: From the Origins to AD 1300",
+    "author": "Romila Thapar",
+    "topics": [
+      "South Asia"
+    ],
+    "shortlist": 10,
+    "order": 11,
+    "candidates": []
+  },
+  {
+    "id": 57,
+    "title": "The Wonder That Was India",
+    "author": "A. L. Basham",
+    "topics": [
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 58,
+    "title": "India: A History",
+    "author": "John Keay",
+    "topics": [
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 59,
+    "title": "The Mughal Empire",
+    "author": "John F. Richards",
+    "topics": [
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 60,
+    "title": "The Argumentative Indian",
+    "author": "Amartya Sen",
+    "topics": [
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 61,
+    "title": "The Idea of India",
+    "author": "Sunil Khilnani",
+    "topics": [
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 62,
+    "title": "Rigveda",
+    "author": "early Vedic hymns",
+    "topics": [
+      "South Asia",
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 63,
+    "title": "Upanishads",
+    "author": "Swami Paramananda · Isa, Katha & Kena selection",
+    "topics": [
+      "South Asia",
+      "Religion"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Upanishads_3283/master/3283.txt",
+    "pg": 3283,
+    "file": "63.txt",
+    "sha256": "c72d8106cfbacd778d5b9545c83899223646d9e84ef7965d02f96dd0458cba1a",
+    "edition": "Three translated Upanishads only",
+    "words": 17648,
+    "sections": 4
+  },
+  {
+    "id": 64,
+    "title": "Bhagavad Gita",
+    "author": "philosophical and religious dialogue",
+    "topics": [
+      "South Asia",
+      "Religion"
+    ],
+    "candidates": [
+      2388
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Ain-i-Akbari",
+    "author": "Abu'l-Fazl's account of Mughal administration",
+    "topics": [
+      "South Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 66,
+    "title": "China: A New History",
+    "author": "John King Fairbank and Merle Goldman",
+    "topics": [
+      "China"
+    ],
+    "shortlist": 11,
+    "order": 12,
+    "candidates": []
+  },
+  {
+    "id": 67,
+    "title": "The Cambridge Illustrated History of China",
+    "author": "Patricia Buckley Ebrey",
+    "topics": [
+      "China"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 68,
+    "title": "The Search for Modern China",
+    "author": "Jonathan D. Spence",
+    "topics": [
+      "China"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 69,
+    "title": "The Early Chinese Empires: Qin and Han",
+    "author": "Mark Edward Lewis",
+    "topics": [
+      "China"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 70,
+    "title": "The Open Empire: A History of China to 1600",
+    "author": "Valerie Hansen",
+    "topics": [
+      "China"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 71,
+    "title": "Analects",
+    "author": "Confucius",
+    "topics": [
+      "China",
+      "Religion"
+    ],
+    "candidates": [
+      3330
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Tao Te Ching",
+    "author": "Laozi",
+    "topics": [
+      "China",
+      "Religion"
+    ],
+    "source": "https://github.com/standardebooks/laozi_tao-te-ching_james-legge",
+    "file": "72.epub",
+    "sha256": "9757e38a5cb5592750bf0f06f3025ddb6b99e815f4cd9a02125298e2dd83b0fa",
+    "words": 38986,
+    "sections": 87
+  },
+  {
+    "id": 73,
+    "title": "Zhuangzi",
+    "author": "Zhuang Zhou",
+    "topics": [
+      "China",
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 74,
+    "title": "Mencius",
+    "author": "Mencius",
+    "topics": [
+      "China",
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 75,
+    "title": "The Venture of Islam",
+    "author": "Marshall G. S. Hodgson",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "shortlist": 12,
+    "order": 13,
+    "candidates": []
+  },
+  {
+    "id": 76,
+    "title": "A History of the Arab Peoples",
+    "author": "Albert Hourani",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 77,
+    "title": "The Persians",
+    "author": "Homa Katouzian",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 78,
+    "title": "The Silk Roads",
+    "author": "Peter Frankopan",
+    "topics": [
+      "Islamic civilization",
+      "Global exchange"
+    ],
+    "shortlist": 15,
+    "order": 15,
+    "candidates": []
+  },
+  {
+    "id": 79,
+    "title": "The Ottoman Empire: The Classical Age",
+    "author": "Halil İnalcık",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 80,
+    "title": "The Muslim Empires of the Ottomans, Safavids, and Mughals",
+    "author": "Stephen F. Dale",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 81,
+    "title": "The Quran",
+    "author": "Traditional",
+    "topics": [
+      "Islamic civilization",
+      "Religion"
+    ],
+    "candidates": [
+      2800
+    ]
+  },
+  {
+    "id": 82,
+    "title": "The Travels of Ibn Battuta",
+    "author": "Ibn Battuta",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 83,
+    "title": "The Canon of Medicine",
+    "author": "Ibn Sina",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 84,
+    "title": "The Book of Optics",
+    "author": "Ibn al-Haytham",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 85,
+    "title": "The Compendious Book on Calculation by Completion and Balancing",
+    "author": "Al-Khwarizmi",
+    "topics": [
+      "Islamic civilization"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 86,
+    "title": "The Shahnameh",
+    "author": "Ferdowsi",
+    "topics": [
+      "Islamic civilization",
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 87,
+    "title": "Africa: A History of a Continent",
+    "author": "John Iliffe",
+    "topics": [
+      "Africa"
+    ],
+    "shortlist": 13,
+    "order": 14,
+    "candidates": []
+  },
+  {
+    "id": 88,
+    "title": "The Golden Rhinoceros",
+    "author": "François-Xavier Fauvelle",
+    "topics": [
+      "Africa"
+    ],
+    "shortlist": 14,
+    "candidates": []
+  },
+  {
+    "id": 89,
+    "title": "The African Origin of Civilization: Myth or Reality",
+    "author": "Cheikh Anta Diop",
+    "topics": [
+      "Africa"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 90,
+    "title": "The History of Africa",
+    "author": "Kevin Shillington",
+    "topics": [
+      "Africa"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 91,
+    "title": "A History of Southeast Asia",
+    "author": "D. G. E. Hall",
+    "topics": [
+      "Southeast Asia"
+    ],
+    "shortlist": 17,
+    "order": 17,
+    "candidates": []
+  },
+  {
+    "id": 92,
+    "title": "Southeast Asia in the Age of Commerce, 1450–1680",
+    "author": "Anthony Reid",
+    "topics": [
+      "Southeast Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 93,
+    "title": "A History of Modern Indonesia",
+    "author": "Adrian Vickers",
+    "topics": [
+      "Southeast Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 94,
+    "title": "The Cambridge History of Southeast Asia",
+    "author": "edited by Nicholas Tarling",
+    "topics": [
+      "Southeast Asia"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 95,
+    "title": "A Modern History of Japan",
+    "author": "Andrew Gordon",
+    "topics": [
+      "Japan & Korea"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 96,
+    "title": "Japan: A Short Cultural History",
+    "author": "George Bailey Sansom",
+    "topics": [
+      "Japan & Korea"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 97,
+    "title": "Korea: The Impossible Country",
+    "author": "Daniel Tudor",
+    "topics": [
+      "Japan & Korea"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 98,
+    "title": "Korea's Place in the Sun",
+    "author": "Bruce Cumings",
+    "topics": [
+      "Japan & Korea"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 99,
+    "title": "1491: New Revelations of the Americas Before Columbus",
+    "author": "Charles C. Mann",
+    "topics": [
+      "The Americas"
+    ],
+    "shortlist": 16,
+    "order": 16,
+    "candidates": []
+  },
+  {
+    "id": 100,
+    "title": "The Maya",
+    "author": "Michael D. Coe and Stephen Houston",
+    "topics": [
+      "The Americas"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 101,
+    "title": "The Incas",
+    "author": "Terence N. D'Altroy",
+    "topics": [
+      "The Americas"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 102,
+    "title": "The Aztecs",
+    "author": "Michael E. Smith",
+    "topics": [
+      "The Americas"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 103,
+    "title": "An Indigenous Peoples' History of the United States",
+    "author": "Roxanne Dunbar-Ortiz",
+    "topics": [
+      "The Americas"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 104,
+    "title": "Popol Vuh",
+    "author": "K'iche' Maya narrative",
+    "topics": [
+      "The Americas",
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 105,
+    "title": "Florentine Codex",
+    "author": "a major source on Nahua life and the Spanish conquest",
+    "topics": [
+      "The Americas"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 106,
+    "title": "The Inheritance of Rome",
+    "author": "Chris Wickham",
+    "topics": [
+      "Europe"
+    ],
+    "order": 18,
+    "candidates": []
+  },
+  {
+    "id": 107,
+    "title": "The Pursuit of Glory",
+    "author": "Tim Blanning",
+    "topics": [
+      "Europe"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 108,
+    "title": "The Birth of the Modern World, 1780–1914",
+    "author": "C. A. Bayly",
+    "topics": [
+      "Europe",
+      "Global exchange"
+    ],
+    "order": 21,
+    "candidates": []
+  },
+  {
+    "id": 109,
+    "title": "The Age of Extremes",
+    "author": "Eric Hobsbawm",
+    "topics": [
+      "Europe"
+    ],
+    "order": 22,
+    "candidates": []
+  },
+  {
+    "id": 110,
+    "title": "The Fatal Shore",
+    "author": "Robert Hughes",
+    "topics": [
+      "Oceania"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 111,
+    "title": "The Cambridge History of the Pacific Islanders",
+    "author": "edited by Donald Denoon and colleagues",
+    "topics": [
+      "Oceania"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 112,
+    "title": "On the Ocean",
+    "author": "Barry Cunliffe",
+    "topics": [
+      "Oceania"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 113,
+    "title": "Before European Hegemony",
+    "author": "Janet Abu-Lughod",
+    "topics": [
+      "Global exchange"
+    ],
+    "shortlist": 18,
+    "order": 19,
+    "candidates": []
+  },
+  {
+    "id": 114,
+    "title": "Horizons: The Global Origins of Modern Science",
+    "author": "James Poskett",
+    "topics": [
+      "Global exchange",
+      "Philosophy of science"
+    ],
+    "shortlist": 20,
+    "candidates": []
+  },
+  {
+    "id": 115,
+    "title": "The World's Religions",
+    "author": "Huston Smith",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 116,
+    "title": "A History of God",
+    "author": "Karen Armstrong",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 117,
+    "title": "The Varieties of Religious Experience",
+    "author": "William James",
+    "topics": [
+      "Religion"
+    ],
+    "source": "https://github.com/standardebooks/william-james_the-varieties-of-religious-experience",
+    "file": "117.epub",
+    "sha256": "fad387ae8bf754ee33a7a2e46b4c97d344b10a9f93fe2ea4aab5d8e844beef72",
+    "words": 184176,
+    "sections": 18
+  },
+  {
+    "id": 118,
+    "title": "The Elementary Forms of Religious Life",
+    "author": "Émile Durkheim",
+    "topics": [
+      "Religion"
+    ],
+    "source": "https://raw.githubusercontent.com/GITenberg/The-Elementary-Forms-of-the-Religious-Life_41360/master/41360.txt",
+    "pg": 41360,
+    "file": "118.txt",
+    "sha256": "fd4ec3a0d85d087a3c93550009f2e72952baabed5afee1491e4caa02ede23fe1",
+    "words": 219266,
+    "sections": 19
+  },
+  {
+    "id": 119,
+    "title": "The Idea of the Holy",
+    "author": "Rudolf Otto",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 120,
+    "title": "The Crest of the Peacock: Non-European Roots of Mathematics",
+    "author": "George Gheverghese Joseph",
+    "topics": [
+      "Mathematics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 121,
+    "title": "Mathematics: The Loss of Certainty",
+    "author": "Morris Kline",
+    "topics": [
+      "Mathematics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 122,
+    "title": "The History of Mathematics: An Introduction",
+    "author": "David M. Burton",
+    "topics": [
+      "Mathematics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 123,
+    "title": "The Nine Chapters on the Mathematical Art",
+    "author": "an ancient Chinese mathematical text",
+    "topics": [
+      "Mathematics"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 124,
+    "title": "The Structure of Scientific Revolutions",
+    "author": "Thomas S. Kuhn",
+    "topics": [
+      "Philosophy of science"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 125,
+    "title": "The Beginning of Infinity",
+    "author": "David Deutsch",
+    "topics": [
+      "Philosophy of science"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 126,
+    "title": "The Logic of Scientific Discovery",
+    "author": "Karl Popper",
+    "topics": [
+      "Philosophy of science"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 127,
+    "title": "The Scientific Revolution",
+    "author": "Steven Shapin",
+    "topics": [
+      "Philosophy of science"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 128,
+    "title": "The Language Instinct",
+    "author": "Steven Pinker",
+    "topics": [
+      "Language & writing"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 129,
+    "title": "The Power of Babel",
+    "author": "John McWhorter",
+    "topics": [
+      "Language & writing"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 130,
+    "title": "The Story of Writing",
+    "author": "Andrew Robinson",
+    "topics": [
+      "Language & writing"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 131,
+    "title": "The Gutenberg Galaxy",
+    "author": "Marshall McLuhan",
+    "topics": [
+      "Language & writing"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 132,
+    "title": "Dhammapada",
+    "author": "Traditional",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": [
+      2017
+    ]
+  },
+  {
+    "id": 133,
+    "title": "Hebrew Bible/Tanakh",
+    "author": "Traditional",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": []
+  },
+  {
+    "id": 134,
+    "title": "New Testament",
+    "author": "Traditional",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": [
+      26361
+    ]
+  },
+  {
+    "id": 135,
+    "title": "Avesta",
+    "author": "Traditional",
+    "topics": [
+      "Religion"
+    ],
+    "candidates": []
+  }
+]
