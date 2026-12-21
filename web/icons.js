@@ -16,6 +16,8 @@ const icons = {
   search: '<path d="m21 21-4.34-4.34" />\n  <circle cx="11" cy="11" r="8" />',
   plus: '<path d="M5 12h14" />\n  <path d="M12 5v14" />',
   x: '<path d="M18 6 6 18" />\n  <path d="m6 6 12 12" />',
+  "arrow-up-to-line": '<path d="M5 3h14" />\n  <path d="m18 13-6-6-6 6" />\n  <path d="M12 7v14" />',
+  "arrow-down-to-line": '<path d="M12 17V3" />\n  <path d="m6 11 6 6 6-6" />\n  <path d="M19 21H5" />',
   "arrow-left": '<path d="m12 19-7-7 7-7" />\n  <path d="M19 12H5" />',
   "arrow-right": '<path d="M5 12h14" />\n  <path d="m12 5 7 7-7 7" />',
   "chevron-right": '<path d="m9 18 6-6-6-6" />',

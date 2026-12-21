@@ -320,9 +320,17 @@ async function reader(b, n, target) {
       `<mark id="m${m.id}" title="${esc(m.note)}">${esc(m.quote)}</mark>`;
     cursor = m.offset + m.quote.length;
   }
-  main.innerHTML = `<div class="reader"><a class="back" href="#book/${b.id}/${n}">${icon("arrow-left")} ${esc(b.title)}</a><div class="readbar"><select aria-label="Section">${sections.map((x) => `<option value="${x.n}" ${x.n == n ? "selected" : ""}>${esc(x.title)}</option>`).join("")}</select><button id="note" title="Select text to highlight, or add a note">${icon("highlighter")} Note</button><button id="size">Aa</button></div><h2>${esc(s.title)}</h2><article id="text">${html + esc(s.text.slice(cursor))}</article><div class="actions">${n > 1 ? `<a href="#read/${b.id}/${n - 1}">← Previous</a>` : ""}<button class="primary" id="next">${n < b.chapters ? "Next section →" : "Finish book"}</button></div></div>`;
+  main.innerHTML = `<div class="reader"><a class="back" href="#book/${b.id}/${n}">${icon("arrow-left")} ${esc(b.title)}</a><div class="readbar">
+    <select aria-label="Section">${sections.map((x) => `<option value="${x.n}" ${x.n == n ? "selected" : ""}>${esc(x.title)}</option>`).join("")}</select>
+    <div class="jump-controls" role="group" aria-label="Section navigation">
+      <button id="jump-top" title="Top of section" aria-label="Top of section">${icon("arrow-up-to-line")}</button>
+      <button id="jump-bottom" title="Bottom of section" aria-label="Bottom of section">${icon("arrow-down-to-line")}</button>
+    </div>
+    <button id="note" title="Select text to highlight, or add a note">${icon("highlighter")} Note</button><button id="size">Aa</button></div><h2>${esc(s.title)}</h2><article id="text">${html + esc(s.text.slice(cursor))}</article><div class="actions">${n > 1 ? `<a href="#read/${b.id}/${n - 1}">← Previous</a>` : ""}<button class="primary" id="next">${n < b.chapters ? "Next section →" : "Finish book"}</button></div></div>`;
   let el = $("#text");
   $(".readbar select").onchange = (e) => go(`read/${b.id}/${e.target.value}`);
+  $("#jump-top").onclick = () => scrollTo(0, 0);
+  $("#jump-bottom").onclick = () => scrollTo(0, document.documentElement.scrollHeight);
   $("#size").onclick = () => el.classList.toggle("big");
   $("#note").onmousedown = (ev) => ev.preventDefault();
   $("#note").onclick = () => {

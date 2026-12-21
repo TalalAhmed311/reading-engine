@@ -564,6 +564,18 @@ article.big {
   border-bottom: 1px solid var(--line);
   margin-bottom: 28px;
 }
+.jump-controls {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.jump-controls button {
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  justify-content: center;
+  color: var(--green);
+}
 .readbar select {
   flex: 1;
   min-width: 0;
@@ -845,6 +857,9 @@ form.actions input {
   }
   .row > small {
     max-width: 50px;
+  }
+  .readbar > button {
+    padding-inline: 6px;
   }
   .readbar {
     gap: 1px;
